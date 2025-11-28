@@ -1,0 +1,44 @@
+[
+  {
+    "nama": "Makassar",
+    "provinsi": "Sulawesi Selatan",
+    "lat": -5.147665,
+    "lng": 119.432732,
+    "deskripsi": "Kota Anging Mammiri, terkenal dengan Pantai Losari dan Coto Makassar."
+  },
+  {
+    "nama": "Manado",
+    "provinsi": "Sulawesi Utara",
+    "lat": 1.474830,
+    "lng": 124.842079,
+    "deskripsi": "Terkenal dengan Taman Laut Bunaken dan Bubur Manado."
+  },
+  {
+    "nama": "Palu",
+    "provinsi": "Sulawesi Tengah",
+    "lat": -0.901225,
+    "lng": 119.832298,
+    "deskripsi": "Ibukota Sulteng, terkenal dengan Jembatan Ponulele (sebelum tsunami)."
+  },
+  {
+    "nama": "Kendari",
+    "provinsi": "Sulawesi Tenggara",
+    "lat": -3.997236,
+    "lng": 122.512070,
+    "deskripsi": "Gerbang wisata Wakatobi."
+  },
+  {
+    "nama": "Gorontalo",
+    "provinsi": "Gorontalo",
+    "lat": 0.543544,
+    "lng": 123.056769,
+    "deskripsi": "Kota Serambi Madinah."
+  },
+  {
+    "nama": "Mamuju",
+    "provinsi": "Sulawesi Barat",
+    "lat": -2.677804,
+    "lng": 118.887642,
+    "deskripsi": "Ibukota provinsi termuda di Sulawesi."
+  }
+]
